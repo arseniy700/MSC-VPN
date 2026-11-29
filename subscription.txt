@@ -3,13 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/msc_vpn_support_bot
 #profile-web-page-url: https://t.me/msc_vpn_support_bot
-#last-update: 1795901398
+#last-update: 1795919622
 #announce: 🏳️БЕЛЫЕ СПИСКИ🗽 | ⚠️ВАЖНО: НЕ ДЛЯ Wi-Fi С ГЛУШИЛКАМИ | 🆘Помощь в TG
 
-vless://4ab6762c-01e6-458e-b666-3759b149ae07@189.74.117.24:443?flow=xtls-rprx-vision&security=reality&sni=api.videodolina.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#MSC %F0%9F%87%B7%F0%9F%87%BA%20%231%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%7C%20%D0%93%D0%9B%D0%A3%D0%A8%D0%98%D0%9B%D0%9A%D0%98
-vless://4ab6762c-01e6-458e-b666-3759b149ae07@189.74.115.9:443?flow=xtls-rprx-vision&security=reality&sni=api.mediaroshcha.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#MSC %F0%9F%87%B7%F0%9F%87%BA%20%232%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%7C%20%D0%93%D0%9B%D0%A3%D0%A8%D0%98%D0%9B%D0%9A%D0%98
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.142:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=frames.larchstatic.com&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=firefox#MSC %F0%9F%87%AA%F0%9F%87%AA%20%233%20%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%20%7C%20%D0%93%D0%9B%D0%A3%D0%A8%D0%98%D0%9B%D0%9A%D0%98
-vless://dcc57d8d-acc8-4198-976f-f88ea9045d90@185.86.145.183:443?encryption=none&security=tls&sni=apiws.wytys.ru&alpn=http%2F1.1&type=ws&host=apiws.wytys.ru&path=%2Fnl7ws&packetEncoding=xudp&fp=android#MSC %F0%9F%87%B3%F0%9F%87%B1%20%234%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%7C%20%D0%93%D0%9B%D0%A3%D0%A8%D0%98%D0%9B%D0%9A%D0%98
-vless://00000000-0000-0000-0000-000000000000@127.0.0.1:443?security=none#MSC ⬇️ ОБЫЧНЫЕ СЕРВЕРЫ
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@8a2e72t.nl11.h1clayd.click:443?flow=xtls-rprx-vision&pbk=VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA&security=reality&sid=8d0d0679f42ffd98&sni=8a2e72t.nl11.h1clayd.click&type=raw&fp=random#MSC %F0%9F%87%B3%F0%9F%87%B1%20%231%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%7C%20Reality
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?&security=reality&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&fp=chrome&sni=5d0319t.nl7.h1clayd.click&type=tcp&headerType=none&host=5d0319t.nl7.h1clayd.click&path=%2F#MSC %F0%9F%87%B3%F0%9F%87%B1%20%232%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%7C%20Reality
+vless://632a4f96-e02f-4f9f-a995-8a5f1ffffd04@18.193.69.87:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI&security=reality&sni=www.amazon.com&type=tcp#MSC %F0%9F%87%A9%F0%9F%87%AA%20%231%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%7C%20Reality
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@85.234.79.18:443?flow=xtls-rprx-vision&security=reality&sni=wargaming.net&fp=firefox&pbk=b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg&sid=b41a7f2ce963d81a#MSC %F0%9F%87%B5%F0%9F%87%B1%20%232%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%7C%20Reality
+vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&security=reality&sid=99d2b87fbd&sni=www.amd.com&type=tcp#MSC %F0%9F%87%BA%F0%9F%87%B8%20%233%20%D0%A1%D0%A8%D0%90%20%7C%20Reality
